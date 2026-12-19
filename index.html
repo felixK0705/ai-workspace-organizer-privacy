@@ -20,18 +20,19 @@
 <section lang="en">
 <h1>Privacy Policy — AI Workspace Organizer</h1>
 <p>Last updated: 2026-12-19</p>
-<p>AI Workspace Organizer is a browser extension that organises links to your projects and chats on ChatGPT, Claude, Grok, Gemini and Perplexity into nested folders.</p>
+<p>AI Workspace Organizer is a browser extension that organises links to your projects and chats across 9 AI platforms (ChatGPT, Claude, Grok, Gemini, Perplexity, NotebookLM, DeepSeek, Kimi and Mistral) into nested folders, with notes, tags, quick jump and a reusable prompt library.</p>
 <h2>What the extension stores</h2>
 <ul>
-<li>The folders you create (name, icon, colour, order).</li>
-<li>The items you add to your workspace: the link, the title, and which site it belongs to.</li>
+<li>The folders you create (name, icon, colour, order, optional notes and tags).</li>
+<li>The items you add to your workspace: the link, the title, optional notes and tags, and which site it belongs to.</li>
+<li>Reusable prompt snippets you choose to save in the Prompt Library.</li>
 <li>Your favourites, the items you recently opened through the extension, and your settings.</li>
 <li>Images you upload as folder icons.</li>
 <li>Diagnostic status of the sidebar integration on each site (for example "mounted" or an error message).</li>
 </ul>
 <p>All of this is stored on your computer in <code>chrome.storage.local</code>. When Chrome account sync is enabled (Settings → Data &amp; Backup), a compressed copy of your folders, links and settings is also stored in <code>chrome.storage.sync</code> so Chrome can synchronise it across computers signed into the same Google account.</p>
 <h2>What the extension reads</h2>
-<p>On the five supported sites, the extension reads the links and titles that are visible in the site's sidebar, so that you can add them to folders. When you open the extension popup, it reads the address and title of the current tab so it can offer to file that page.</p>
+<p>On the nine supported sites, the extension reads the links and titles that are visible in the site's sidebar, so that you can add them to folders. When you open the extension popup or click the browser right-click menu, it reads the address and title of the current tab so it can offer to file that page. When you explicitly click "Insert" on a saved prompt, it inserts that prompt text into the visible input box on the page.</p>
 <p>The extension does not read the content of your chats, cookies, passwords or tokens, and does not call any private API of these sites.</p>
 <h2>What is sent off your device</h2>
 <p>Nothing is sent to us or any third-party server. The extension has no backend server, makes no network requests of its own, and contains no analytics, advertising or tracking. If you keep Chrome account sync enabled, Chrome synchronises your folders and links through your own Google account via <code>chrome.storage.sync</code>. Your data is never sold, shared or transferred to anyone.</p>
@@ -42,9 +43,11 @@
 </ul>
 <h2>Permissions</h2>
 <ul>
-<li><code>storage</code>: save your workspace on your computer.</li>
+<li><code>storage</code>: save your workspace locally and optionally sync via Chrome Sync.</li>
 <li><code>activeTab</code>: read the address and title of the current tab when you open the popup, to offer filing that page.</li>
-<li>Access to chatgpt.com, chat.openai.com, claude.ai, grok.com, gemini.google.com and perplexity.ai: show the Workspace panel and read the visible sidebar links on those sites.</li>
+<li><code>contextMenus</code>: add a "Save to AI Workspace" right-click menu on the 9 supported AI sites to quickly file the current chat into any folder.</li>
+<li><code>tabGroups</code>: group tabs into a named, colour-coded Chrome tab group when you choose "Open all as tab group" on a folder.</li>
+<li>Access to chatgpt.com, chat.openai.com, claude.ai, grok.com, gemini.google.com, perplexity.ai, notebooklm.google.com, chat.deepseek.com, kimi.com, kimi.moonshot.cn and chat.mistral.ai: show the Workspace panel, quick jump overlay and visible sidebar links on those sites.</li>
 </ul>
 <h2>Changes</h2>
 <p>If this policy changes, the new version will be published at this address with a new date.</p>
@@ -54,18 +57,19 @@
 <section lang="zh-Hant">
 <h1>隱私權政策 — AI Workspace Organizer</h1>
 <p>最後更新：2026-12-19</p>
-<p>AI Workspace Organizer 是一款瀏覽器擴充功能，把你在 ChatGPT、Claude、Grok、Gemini、Perplexity 的專案與對話連結整理進多層資料夾。</p>
+<p>AI Workspace Organizer 是一款瀏覽器擴充功能，支援 9 大 AI 平台（ChatGPT、Claude、Grok、Gemini、Perplexity、NotebookLM、DeepSeek、Kimi、Mistral），將你的專案與對話連結整理進多層資料夾，並提供備註標籤、快速跳轉與常用提示詞庫。</p>
 <h2>擴充功能儲存的資料</h2>
 <ul>
-<li>你建立的資料夾（名稱、圖示、顏色、順序）。</li>
-<li>你加入工作區的項目：網址、標題、所屬網站。</li>
+<li>你建立的資料夾（名稱、圖示、顏色、順序、選填備註與標籤）。</li>
+<li>你加入工作區的項目：網址、標題、選填備註與標籤、所屬網站。</li>
+<li>你主動存入「常用提示詞庫」的提示詞內容與標籤。</li>
 <li>最愛、透過擴充功能最近開啟的項目、以及設定。</li>
 <li>你上傳作為資料夾圖示的圖片。</li>
 <li>各網站側邊欄整合的診斷狀態（例如「已掛載」或錯誤訊息）。</li>
 </ul>
 <p>以上資料會優先儲存在你電腦上的 <code>chrome.storage.local</code>。開啟「設定 → 資料與備份」中的 Google 帳號同步時，壓縮後的資料夾、連結與設定也會存入 <code>chrome.storage.sync</code>，讓 Chrome 自動同步到登入同一 Google 帳號的其他電腦。</p>
 <h2>擴充功能讀取的內容</h2>
-<p>在五個支援的網站上，擴充功能會讀取側邊欄中看得到的連結與標題，讓你可以把它們加入資料夾。開啟擴充功能的彈出視窗時，會讀取目前分頁的網址與標題，用來提供「收藏這個頁面」。</p>
+<p>在九個支援的網站上，擴充功能會讀取側邊欄中看得到的連結與標題，讓你可以把它們加入資料夾。開啟擴充功能的彈出視窗或使用瀏覽器右鍵選單時，會讀取目前分頁的網址與標題，用來提供「收藏這個頁面」。只有當你主動點擊提示詞的「插入」按鈕時，才會將該段提示詞文字填入頁面的輸入框。</p>
 <p>擴充功能不讀取對話內容、Cookie、密碼或 Token，也不呼叫這些網站的任何未公開 API。</p>
 <h2>傳送到裝置外的資料</h2>
 <p>不會傳送給開發者或任何第三方伺服器。本擴充功能沒有後端伺服器、不自行發出網路請求，也沒有分析、廣告或追蹤。若開啟 Chrome 帳號同步，你的資料夾與連結僅會透過你自己的 Google 帳號經由 <code>chrome.storage.sync</code> 在各裝置間同步（隨時可在設定中關閉）。你的資料不會被販售、分享或轉移給任何人。</p>
@@ -76,9 +80,11 @@
 </ul>
 <h2>權限</h2>
 <ul>
-<li><code>storage</code>：把工作區存在你的電腦。</li>
+<li><code>storage</code>：將工作區儲存於本機，並可選擇透過 Chrome Sync 跨電腦同步。</li>
 <li><code>activeTab</code>：開啟彈出視窗時讀取目前分頁的網址與標題，用來提供「收藏這個頁面」。</li>
-<li>chatgpt.com、chat.openai.com、claude.ai、grok.com、gemini.google.com、perplexity.ai 的存取權：在這些網站顯示工作區面板，並讀取側邊欄中看得到的連結。</li>
+<li><code>contextMenus</code>：在 9 個支援的 AI 網站提供「收藏到 AI 工作區」右鍵選單，快速把目前對話存進指定資料夾。</li>
+<li><code>tabGroups</code>：當你對資料夾執行「以分頁群組開啟全部」時，自動建立對應名稱與顏色的 Chrome 分頁群組。</li>
+<li>chatgpt.com、chat.openai.com、claude.ai、grok.com、gemini.google.com、perplexity.ai、notebooklm.google.com、chat.deepseek.com、kimi.com、kimi.moonshot.cn、chat.mistral.ai 的存取權：在這些網站顯示工作區面板、快速跳轉列與讀取側邊欄可見連結。</li>
 </ul>
 <h2>政策變更</h2>
 <p>本政策如有變更，新版本會公布在同一個網址並更新日期。</p>
