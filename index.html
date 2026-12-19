@@ -19,7 +19,7 @@
 <main>
 <section lang="en">
 <h1>Privacy Policy — AI Workspace Organizer</h1>
-<p>Last updated: 2026-10-12</p>
+<p>Last updated: 2026-12-19</p>
 <p>AI Workspace Organizer is a browser extension that organises links to your projects and chats on ChatGPT, Claude, Grok, Gemini and Perplexity into nested folders.</p>
 <h2>What the extension stores</h2>
 <ul>
@@ -29,12 +29,12 @@
 <li>Images you upload as folder icons.</li>
 <li>Diagnostic status of the sidebar integration on each site (for example "mounted" or an error message).</li>
 </ul>
-<p>All of this is stored on your computer in <code>chrome.storage.local</code>.</p>
+<p>All of this is stored on your computer in <code>chrome.storage.local</code>. When Chrome account sync is enabled (Settings → Data &amp; Backup), a compressed copy of your folders, links and settings is also stored in <code>chrome.storage.sync</code> so Chrome can synchronise it across computers signed into the same Google account.</p>
 <h2>What the extension reads</h2>
 <p>On the five supported sites, the extension reads the links and titles that are visible in the site's sidebar, so that you can add them to folders. When you open the extension popup, it reads the address and title of the current tab so it can offer to file that page.</p>
 <p>The extension does not read the content of your chats, cookies, passwords or tokens, and does not call any private API of these sites.</p>
 <h2>What is sent off your device</h2>
-<p>Nothing. The extension has no server, makes no network requests, and contains no analytics, advertising or tracking. Your data is not sold, shared or transferred to anyone.</p>
+<p>Nothing is sent to us or any third-party server. The extension has no backend server, makes no network requests of its own, and contains no analytics, advertising or tracking. If you keep Chrome account sync enabled, Chrome synchronises your folders and links through your own Google account via <code>chrome.storage.sync</code>. Your data is never sold, shared or transferred to anyone.</p>
 <h2>Your control</h2>
 <ul>
 <li>Export your workspace as a JSON file at any time (Settings → Data &amp; Backup).</li>
@@ -53,7 +53,7 @@
 </section><hr>
 <section lang="zh-Hant">
 <h1>隱私權政策 — AI Workspace Organizer</h1>
-<p>最後更新：2026-10-12</p>
+<p>最後更新：2026-12-19</p>
 <p>AI Workspace Organizer 是一款瀏覽器擴充功能，把你在 ChatGPT、Claude、Grok、Gemini、Perplexity 的專案與對話連結整理進多層資料夾。</p>
 <h2>擴充功能儲存的資料</h2>
 <ul>
@@ -63,12 +63,12 @@
 <li>你上傳作為資料夾圖示的圖片。</li>
 <li>各網站側邊欄整合的診斷狀態（例如「已掛載」或錯誤訊息）。</li>
 </ul>
-<p>以上全部存在你電腦上的 <code>chrome.storage.local</code>。</p>
+<p>以上資料會優先儲存在你電腦上的 <code>chrome.storage.local</code>。開啟「設定 → 資料與備份」中的 Google 帳號同步時，壓縮後的資料夾、連結與設定也會存入 <code>chrome.storage.sync</code>，讓 Chrome 自動同步到登入同一 Google 帳號的其他電腦。</p>
 <h2>擴充功能讀取的內容</h2>
 <p>在五個支援的網站上，擴充功能會讀取側邊欄中看得到的連結與標題，讓你可以把它們加入資料夾。開啟擴充功能的彈出視窗時，會讀取目前分頁的網址與標題，用來提供「收藏這個頁面」。</p>
 <p>擴充功能不讀取對話內容、Cookie、密碼或 Token，也不呼叫這些網站的任何未公開 API。</p>
 <h2>傳送到裝置外的資料</h2>
-<p>沒有。擴充功能沒有伺服器、不發出任何網路請求，也沒有分析、廣告或追蹤。你的資料不會被販售、分享或轉移給任何人。</p>
+<p>不會傳送給開發者或任何第三方伺服器。本擴充功能沒有後端伺服器、不自行發出網路請求，也沒有分析、廣告或追蹤。若開啟 Chrome 帳號同步，你的資料夾與連結僅會透過你自己的 Google 帳號經由 <code>chrome.storage.sync</code> 在各裝置間同步（隨時可在設定中關閉）。你的資料不會被販售、分享或轉移給任何人。</p>
 <h2>你的控制權</h2>
 <ul>
 <li>隨時可以把工作區匯出成 JSON 檔（設定 → 資料與備份）。</li>
